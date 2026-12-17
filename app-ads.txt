@@ -8262,3 +8262,5 @@ yieldmo.com, 3377199372461613093, RESELLER
 yieldmo.com, 3746143199094055132, RESELLER
 yieldmo.com, 2719019867620450718, RESELLER
 zetaglobal.net, 546, RESELLER
+#=== CAS.AI account line (Booblyc)
+cas.ai, 3c79388b-3ad8-4cd6-8e1e-43de5742ead9, DIRECT
